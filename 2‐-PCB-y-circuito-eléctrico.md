@@ -10,6 +10,11 @@ Como solución a este problema, se llevó a cabo una modificación en la forma d
 
 Esta adaptación no solo resolvió el problema de colisión, sino que también garantizó una disposición más eficiente y compacta de los componentes, optimizando el espacio y mejorando la accesibilidad para futuras actualizaciones o mantenimientos. La meticulosa atención prestada a esta modificación refleja nuestro compromiso con la excelencia técnica y la resolución proactiva de desafíos en la ejecución de este emocionante proyecto de robot resolvente de cubo Rubik.
 
+Para visualizarlo en 3D, accede al siguiente enlace, https://unaibustin.github.io/RUBK/, y pon la siguiente imagen en tu teléfono móvil:
+
+![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/156079321/690599f8-d3f0-4e93-a771-4dca8ac0c2f8)
+
+
 ![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/156079321/62bd323d-b2bb-43f9-adc7-fd60e426062e)
 
 
