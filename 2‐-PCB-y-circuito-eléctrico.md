@@ -5,8 +5,12 @@ Durante las fases iniciales de implementación del proyecto, se identificó un d
 
 Como solución a este problema, se llevó a cabo una modificación en la forma de la placa. Mediante un proceso de recorte preciso, se ajustó la forma de la placa para evitar cualquier interferencia con los componentes del Raspberry Pi. Este ajuste permitió una alineación óptima y una conexión sin obstáculos entre la placa de conexiones y el Raspberry Pi.
 
-![WhatsApp Image 2024-01-10 at 15 16 42](https://github.com/xabiercaballero/CUBO-RUBIK/assets/156079321/fb401bdb-dbfe-46a7-a6f2-69bed4f30c3a)
+![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/156079321/15c03a7c-d011-4e26-adda-b4457e80c727)
+![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/156079321/00522adc-edec-4cea-96a1-4a74eeb50d86)
 
 Esta adaptación no solo resolvió el problema de colisión, sino que también garantizó una disposición más eficiente y compacta de los componentes, optimizando el espacio y mejorando la accesibilidad para futuras actualizaciones o mantenimientos. La meticulosa atención prestada a esta modificación refleja nuestro compromiso con la excelencia técnica y la resolución proactiva de desafíos en la ejecución de este emocionante proyecto de robot resolvente de cubo Rubik.
+
+![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/156079321/62bd323d-b2bb-43f9-adc7-fd60e426062e)
+
 
 
