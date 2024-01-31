@@ -9,3 +9,8 @@ La primera función de nombre Function_Melody.py esta diseñada para poder emiti
 
 La segunda función de nombre Melody_Win.py esta diseñada para emitir el sonido de la canción de cumpleaños feliz.
 https://github.com/xabiercaballero/CUBO-RUBIK/blob/main/Code/Melody_Win.py
+
+Finalmente, se introducen las funciones dentro del programa principal de tal manera de que la función Function_Melody este sonando mientras el robot este resolviendo el Cubo de Rubik. A su vez cuando el robot da como resuelto el cubo la Function_Melody deje de emitir sonido y de paso a la función de Win_Melody.
+
+El programa final con la modificación incluida tiene el nombre de Cubotino_T.py:
+https://github.com/xabiercaballero/CUBO-RUBIK/blob/main/Code/Cubotino_T.py
