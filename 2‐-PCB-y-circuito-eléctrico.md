@@ -1,6 +1,7 @@
 Durante las fases iniciales de implementación del proyecto, se identificó un desafío crucial en la disposición física del robot. La placa diseñada para alojar las conexiones de los servomotores y facilitar la interconexión con el Raspberry Pi demostró una colisión inesperada con los componentes del Raspberry Pi. Esta colisión impedía una conexión efectiva entre la placa y el Raspberry Pi, comprometiendo la integridad del diseño.
 
-![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/155981959/b6758d2a-8613-4825-a82f-f3e1281b813b)
+![image](https://github.com/xabiercaballero/CUBO-RUBIK/assets/155981959/ee170a1b-861a-4930-8265-8dc30a6d8837)
+
 
 Como solución a este problema, se llevó a cabo una modificación en la forma de la placa. Mediante un proceso de recorte preciso, se ajustó la forma de la placa para evitar cualquier interferencia con los componentes del Raspberry Pi. Este ajuste permitió una alineación óptima y una conexión sin obstáculos entre la placa de conexiones y el Raspberry Pi.
 
