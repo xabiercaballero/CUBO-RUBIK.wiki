@@ -1,0 +1,1 @@
+Esta página esta destinada a mostrar el rediseño realizado sobre el PBC del proyecto.
